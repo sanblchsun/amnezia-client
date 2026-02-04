@@ -156,6 +156,9 @@ void CoreController::initControllers()
 
     m_apiNewsController.reset(new ApiNewsController(m_newsModel, m_settings, m_serversModel, this));
     m_engine->rootContext()->setContextProperty("ApiNewsController", m_apiNewsController.get());
+
+    m_updateController.reset(new UpdateController(m_settings));
+    m_engine->rootContext()->setContextProperty("UpdateController", m_updateController.get());
 }
 
 void CoreController::initAndroidController()
@@ -229,6 +232,7 @@ void CoreController::initSignalHandlers()
     initAmneziaDnsToggledHandler();
     initPrepareConfigHandler();
     initStrictKillSwitchHandler();
+    initUpdateFoundHandler();
 }
 
 void CoreController::initNotificationHandler()
@@ -381,6 +385,21 @@ void CoreController::initStrictKillSwitchHandler()
 {
     connect(m_settingsController.get(), &SettingsController::strictKillSwitchEnabledChanged, m_vpnConnection.get(),
             &VpnConnection::onKillSwitchModeChanged);
+}
+
+void CoreController::initUpdateFoundHandler()
+{
+#if !defined(Q_OS_ANDROID) && !defined(Q_OS_IOS)
+    connect(m_updateController.get(), &UpdateController::updateFound, this, [this]() {
+        const QString version = m_updateController->getVersion();
+        const QString updateId = version.isEmpty() ? QStringLiteral("update") : QStringLiteral("update-%1").arg(version);
+        m_newsModel->setUpdateNotification(updateId, m_updateController->getHeaderText(), m_updateController->getChangelogText());
+    });
+
+    // Start update check after news are fetched to avoid rate limit issues
+    // Redo after throttler will be implemented
+    connect(m_apiNewsController.get(), &ApiNewsController::fetchNewsFinished, m_updateController.get(), &UpdateController::checkForUpdates);
+#endif
 }
 
 QSharedPointer<PageController> CoreController::pageController() const

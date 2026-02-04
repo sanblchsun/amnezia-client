@@ -3,6 +3,8 @@
 #include "core/api/apiUtils.h"
 #include <QJsonDocument>
 #include <QJsonObject>
+#include <QEventLoop>
+#include <QTimer>
 
 namespace
 {
@@ -63,7 +65,7 @@ void ApiNewsController::fetchNews(bool showError)
             }
         }
 
-        m_newsModel->updateModel(newsArray);
+        m_newsModel->setNewsList(newsArray);
         emit fetchNewsFinished();
     });
 }
