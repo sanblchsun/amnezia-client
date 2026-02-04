@@ -25,7 +25,7 @@ PageType {
         anchors.top: parent.top
         anchors.left: parent.left
         anchors.right: parent.right
-        anchors.topMargin: 20 + SettingsController.safeAreaTopMargin
+        anchors.topMargin: 20 + PageController.safeAreaTopMargin
 
         onActiveFocusChanged: {
             if(backButton.enabled && backButton.activeFocus) {
@@ -55,7 +55,7 @@ PageType {
             width: listView.width
 
             property alias vpnAddressSubnetTextField: vpnAddressSubnetTextField
-            property bool isEnabled: ServersModel.isProcessedServerHasWriteAccess()
+            property bool isEnabled: ServersUiController.isProcessedServerHasWriteAccess()
 
             spacing: 0
 
@@ -559,7 +559,7 @@ PageType {
                         }
 
                         PageController.goToPage(PageEnum.PageSetupWizardInstalling);
-                        InstallController.updateContainer(AwgConfigModel.getConfig())
+                        InstallController.updateContainer(ServersUiController.processedIndex, ProtocolEnum.Awg)
                     }
 
                     var noButtonFunction = function() {}

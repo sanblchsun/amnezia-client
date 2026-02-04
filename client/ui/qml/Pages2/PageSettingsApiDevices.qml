@@ -23,7 +23,7 @@ PageType {
         id: listView
 
         anchors.fill: parent
-        anchors.topMargin: 20 + SettingsController.safeAreaTopMargin
+        anchors.topMargin: 20 + PageController.safeAreaTopMargin
         anchors.bottomMargin: 24
 
         model: ApiDevicesModel
@@ -71,7 +71,7 @@ PageType {
                 rightImageSource: "qrc:/images/controls/trash.svg"
 
                 clickedFunction: function() {
-                    if (isCurrentDevice && ServersModel.isDefaultServerCurrentlyProcessed() && ConnectionController.isConnected) {
+                    if (isCurrentDevice && ServersUiController.isDefaultServerCurrentlyProcessed() && ConnectionController.isConnected) {
                         PageController.showNotificationMessage(qsTr("Cannot unlink device during active connection"))
                         return
                     }
@@ -97,8 +97,8 @@ PageType {
 
     function deactivateExternalDevice(supportTag, countryCode) {
         PageController.showBusyIndicator(true)
-        if (ApiConfigsController.deactivateExternalDevice(supportTag, countryCode)) {
-            ApiSettingsController.getAccountInfo(true)
+        if (SubscriptionUiController.deactivateExternalDevice(supportTag, countryCode)) {
+            SubscriptionUiController.getAccountInfo(ServersUiController.getProcessedServerIndex(), true)
         }
         PageController.showBusyIndicator(false)
     }

@@ -1,6 +1,11 @@
 #include "ikev2ConfigModel.h"
 
-#include "protocols/protocols_defs.h"
+#include "core/utils/protocolEnum.h"
+#include "core/protocols/protocolUtils.h"
+#include "core/utils/constants/configKeys.h"
+#include "core/utils/constants/protocolConstants.h"
+
+using namespace amnezia;
 
 Ikev2ConfigModel::Ikev2ConfigModel(QObject *parent) : QAbstractListModel(parent)
 {
@@ -14,7 +19,7 @@ int Ikev2ConfigModel::rowCount(const QModelIndex &parent) const
 
 bool Ikev2ConfigModel::setData(const QModelIndex &index, const QVariant &value, int role)
 {
-    if (!index.isValid() || index.row() < 0 || index.row() >= ContainerProps::allContainers().size()) {
+    if (!index.isValid() || index.row() < 0 || index.row() >= ContainerUtils::allContainers().size()) {
         return false;
     }
 
@@ -34,8 +39,8 @@ QVariant Ikev2ConfigModel::data(const QModelIndex &index, int role) const
     }
 
     switch (role) {
-    case Roles::PortRole: return m_protocolConfig.value(config_key::port).toString(protocols::shadowsocks::defaultPort);
-    case Roles::CipherRole: return m_protocolConfig.value(config_key::cipher).toString(protocols::shadowsocks::defaultCipher);
+    case Roles::PortRole: return m_protocolConfig.value(config_key::port).toString("");
+    case Roles::CipherRole: return m_protocolConfig.value(config_key::cipher).toString("");
     }
 
     return QVariant();
@@ -44,20 +49,20 @@ QVariant Ikev2ConfigModel::data(const QModelIndex &index, int role) const
 void Ikev2ConfigModel::updateModel(const QJsonObject &config)
 {
     beginResetModel();
-    m_container = ContainerProps::containerFromString(config.value(config_key::container).toString());
+    m_container = ContainerUtils::containerFromString(config.value(config_key::container).toString());
 
     m_fullConfig = config;
-    QJsonObject protocolConfig = config.value(config_key::shadowsocks).toObject();
+    QJsonObject protocolConfig = QJsonObject(); // IKEv2 doesn't use a specific protocol config key
 
-    m_protocolConfig.insert(config_key::cipher, protocolConfig.value(config_key::cipher).toString(protocols::shadowsocks::defaultCipher));
-    m_protocolConfig.insert(config_key::port, protocolConfig.value(config_key::port).toString(protocols::shadowsocks::defaultPort));
+    m_protocolConfig.insert(config_key::cipher, protocolConfig.value(config_key::cipher).toString(""));
+    m_protocolConfig.insert(config_key::port, protocolConfig.value(config_key::port).toString(""));
 
     endResetModel();
 }
 
 QJsonObject Ikev2ConfigModel::getConfig()
 {
-    m_fullConfig.insert(config_key::shadowsocks, m_protocolConfig);
+    // IKEv2 doesn't use a specific protocol config key, just return the full config
     return m_fullConfig;
 }
 
