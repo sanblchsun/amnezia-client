@@ -754,9 +754,11 @@ bool ApiConfigsController::updateServiceFromGateway(const int serverIndex, const
         } else {
             emit changeApiCountryFinished(tr("Successfully changed the country of connection to %1").arg(newCountryName));
         }
+        emit updateServiceFromGatewayCompleted(true, serverIndex);
         return true;
     } else {
         emit errorOccurred(errorCode);
+        emit updateServiceFromGatewayCompleted(false, serverIndex);
         return false;
     }
 }
@@ -922,6 +924,18 @@ bool ApiConfigsController::isVlessProtocol()
     auto apiConfigObject = serverConfigObject.value(configKey::apiConfig).toObject();
 
     if (apiConfigObject[configKey::serviceProtocol].toString() == "vless") {
+        return true;
+    }
+    return false;
+}
+
+bool ApiConfigsController::isAwgProtocol()
+{
+    auto serverIndex = m_serversModel->getProcessedServerIndex();
+    auto serverConfigObject = m_serversModel->getServerConfig(serverIndex);
+    auto apiConfigObject = serverConfigObject.value(configKey::apiConfig).toObject();
+
+    if (apiConfigObject[configKey::serviceProtocol].toString() == "awg") {
         return true;
     }
     return false;

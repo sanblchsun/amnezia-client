@@ -40,6 +40,12 @@ public slots:
 
     void onTranslationsUpdated();
 
+    void checkAndStartAwgStateTimer();
+    void onUpdateServiceFromGatewayCompleted(bool success, int serverIndex);
+
+private slots:
+    void onAwgStateTimeout();
+
 signals:
     void connectToVpn(int serverIndex, const ServerCredentials &credentials, DockerContainer container, const QJsonObject &vpnConfiguration);
     void disconnectFromVpn();
@@ -52,11 +58,15 @@ signals:
     void preparingConfig();
     void prepareConfig();
 
+    void requestSetCurrentProtocol(const QString &protocolName);
+    void requestUpdateServiceFromGateway(int serverIndex, const QString &newCountryCode, const QString &newCountryName, bool reloadServiceConfig);
+
 private:
     Vpn::ConnectionState getCurrentConnectionState();
 
     void continueConnection();
 
+    QTimer m_awgStateTimer;
     QSharedPointer<ServersModel> m_serversModel;
     QSharedPointer<ContainersModel> m_containersModel;
     QSharedPointer<ClientManagementModel> m_clientManagementModel;
@@ -70,6 +80,11 @@ private:
     QString m_connectionStateText = tr("Connect");
 
     Vpn::ConnectionState m_state;
+
+    // State for async API operations
+    int m_pendingApiServerIndex = -1;
+    bool m_apiSwitched = false;
+    bool m_waitingForApiUpdate = false;
 };
 
 #endif // CONNECTIONCONTROLLER_H
