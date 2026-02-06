@@ -94,6 +94,33 @@ public:
         setValue("Conf/startMinimized", enabled);
     }
 
+    bool isFileEncryption() const
+    {
+        return value("Sec/fileEncryption", false).toBool();
+    }
+    void setFileEncryption(bool enabled)
+    {
+        setValue("Sec/fileEncryption", enabled);
+    }
+
+    QString getPassword() const
+    {
+        return value("Sec/password", "").toString();
+    }
+    void setPassword(const QString &pwd)
+    {
+        setValue("Sec/password", pwd);
+    }
+
+    QString getHint() const
+    {
+        return value("Sec/hint", "").toString();
+    }
+    void setHint(const QString &hint)
+    {
+        setValue("Sec/hint", hint);
+    }
+    
     bool isNewsNotifications() const
     {
         return value("Conf/newsNotifications", true).toBool();

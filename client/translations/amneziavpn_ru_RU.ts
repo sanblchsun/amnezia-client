@@ -74,12 +74,14 @@
 <context>
     <name>ApiConfigsController</name>
     <message>
+        <location filename="../ui/controllers/api/apiConfigsController.cpp" line="441"/>
         <location filename="../ui/controllers/api/apiConfigsController.cpp" line="499"/>
         <location filename="../ui/controllers/api/apiConfigsController.cpp" line="703"/>
         <source>%1 installed successfully.</source>
         <translation>%1 успешно установлен.</translation>
     </message>
     <message>
+        <location filename="../ui/controllers/api/apiConfigsController.cpp" line="505"/>
         <location filename="../ui/controllers/api/apiConfigsController.cpp" line="640"/>
         <source>Subscription restored successfully.</source>
         <translation>Подписка успешно восстановлена.</translation>
@@ -90,6 +92,7 @@
         <translation>Конфигурация API перезагружена</translation>
     </message>
     <message>
+        <location filename="../ui/controllers/api/apiConfigsController.cpp" line="509"/>
         <location filename="../ui/controllers/api/apiConfigsController.cpp" line="772"/>
         <source>Successfully changed the country of connection to %1</source>
         <translation>Страна подключения изменена на %1</translation>
@@ -341,6 +344,14 @@
         <location filename="../ui/qml/Controls2/ContextMenuType.qml" line="29"/>
         <source>&amp;SelectAll</source>
         <translation>Выбрать всё</translation>
+    </message>
+</context>
+<context>
+    <name>EncryptionIndicator</name>
+    <message>
+        <location filename="../ui/qml/Components/EncryptionIndicator.qml" line="55"/>
+        <source> &lt;a href=&quot;learnMore&quot; style=&quot;text-decoration:none; color:%1&quot;&gt;Learn more&lt;/a&gt;</source>
+        <translation>&lt;a href=&quot;Подробнее&quot; style=&quot;text-decoration:none; color:%1&quot;&gt;Learn more&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -1895,67 +1906,72 @@ Thank you for staying with us!</source>
         <translation>Для настройки роутера или приложения AmneziaWG</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="73"/>
+        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="70"/>
+        <source>Encryption enabled.</source>
+        <translation>Шифрование включено.</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="83"/>
         <source>The configuration needs to be reissued</source>
         <translation>Необходимо заново скачать конфигурацию и добавить ее в приложение</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="135"/>
+        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="145"/>
         <source> configuration file</source>
         <translation> файл конфигурации</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="149"/>
+        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="159"/>
         <source>Generate a new configuration file</source>
         <translation>Создать новый файл конфигурации</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="150"/>
+        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="160"/>
         <source>The previously created one will stop working</source>
         <translation>Ранее созданный файл перестанет работать</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="168"/>
+        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="178"/>
         <source>Revoke the current configuration file</source>
         <translation>Отозвать текущий  файл конфигурации</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="201"/>
+        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="211"/>
         <source>Config file saved</source>
         <translation>Файл конфигурации сохранен</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="215"/>
+        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="225"/>
         <source>The config has been revoked</source>
         <translation>Конфигурация была отозвана</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="222"/>
+        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="232"/>
         <source>Generate a new %1 configuration file?</source>
         <translation>Создать новый %1 файл конфигурации?</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="224"/>
+        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="234"/>
         <source>Revoke the current %1 configuration file?</source>
         <translation>Отозвать текущий %1 файл конфигурации?</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="227"/>
+        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="237"/>
         <source>Your previous configuration file will no longer work, and it will not be possible to connect using it</source>
         <translation>Ваш предыдущий файл конфигурации не будет работать, и вы больше не сможете использовать его для подключения</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="228"/>
+        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="238"/>
         <source>Download</source>
         <translation>Скачать</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="228"/>
+        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="238"/>
         <source>Continue</source>
         <translation>Продолжить</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="229"/>
+        <location filename="../ui/qml/Pages2/PageSettingsApiNativeConfigs.qml" line="239"/>
         <source>Cancel</source>
         <translation>Отменить</translation>
     </message>
@@ -2174,6 +2190,180 @@ Thank you for staying with us!</source>
     </message>
 </context>
 <context>
+    <name>PageSettingsAppEncryption</name>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppEncryption.qml" line="27"/>
+        <source>Encryption enabled</source>
+        <translation>Шифрование включено</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppEncryption.qml" line="27"/>
+        <source>Encryption disabled</source>
+        <translation>Шифрование выключено</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppEncryption.qml" line="69"/>
+        <source>Password &amp; Encryption</source>
+        <translation>Пароль и шифрование</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppEncryption.qml" line="70"/>
+        <source>Password protection for backups and configuration files.
+Required to restore or import encrypted files.</source>
+        <translation>Пароль используется для защиты резервных копий и файлов конфигурации.
+Он потребуется при восстановлении или импорте зашифрованных файлов.</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppEncryption.qml" line="84"/>
+        <source>Learn more</source>
+        <translation>Подробнее</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppEncryption.qml" line="94"/>
+        <source>Password set. Encryption enabled</source>
+        <translation>Пароль задан. Шифрование включено</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppEncryption.qml" line="107"/>
+        <source>Disable encryption</source>
+        <translation>Выключить шифрование</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppEncryption.qml" line="174"/>
+        <source>If the password is forgotten, it can be recovered. To reset the password, &lt;a href=&quot;appSettings&quot; style=&quot;text-decoration:none; color:%1;&quot;&gt;settings must be reset&lt;/a&gt;.
+Encrypted files can only be opened with password used to encrypt them</source>
+        <translation>Если забудете пароль, восстановить его нельзя. Чтобы сбросить пароль, придется &lt;a href=&quot;appSettings&quot; style=&quot;text-decoration:none; color:%1;&quot;&gt;сбросить все настройки&lt;/a&gt;.
+Зашифрованные файлы открываются только тем паролем, которым были зашифрованы</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppEncryption.qml" line="134"/>
+        <source>Change password</source>
+        <translation>Измененить пароль</translation>
+    </message>
+</context>
+<context>
+    <name>PageSettingsAppPassword</name>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppPassword.qml" line="65"/>
+        <source>Password &amp; Encryption</source>
+        <translation>Пароль и шифрование</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppPassword.qml" line="65"/>
+        <source>Change password</source>
+        <translation>Изменение пароля</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppPassword.qml" line="66"/>
+        <source>Existing encrypted files will still require the old password.
+The new password will be used for new encrypted files.</source>
+        <translation>Ранее зашифрованные файлы по-прежнему будут требовать старый пароль.
+Новый пароль будет использоваться для новых зашифрованных файлов</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppPassword.qml" line="67"/>
+        <source>Password protection for backups and configuration files.
+Required to restore or import encrypted files.</source>
+        <translation>Пароль используется для защиты резервных копий и файлов конфигурации.
+Он потребуется при восстановлении или импорте зашифрованных файлов.</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppPassword.qml" line="81"/>
+        <source>Learn more</source>
+        <translation>Подробнее</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppPassword.qml" line="93"/>
+        <source>Password not set. Encryption disabled</source>
+        <translation>Пароль не задан. Шифрование выключено</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppPassword.qml" line="144"/>
+        <source>Continue</source>
+        <translation>Продолжить</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppPassword.qml" line="171"/>
+        <source>Password cannot be empty</source>
+        <translation>Пароль не может быть пустым</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppPassword.qml" line="174"/>
+        <source>Password too short</source>
+        <translation>Пароль слишком короткий</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppPassword.qml" line="189"/>
+        <source>New password</source>
+        <translation>Новый пароль</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppPassword.qml" line="189"/>
+        <source>Set encryption password</source>
+        <translation>Придумайте пароль шифрования</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppPassword.qml" line="202"/>
+        <source>New password hint (optional)</source>
+        <translation>Новая подсказка (необязательно)</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppPassword.qml" line="202"/>
+        <source>Password hint</source>
+        <translation>Подсказка</translation>
+    </message>
+</context>
+<context>
+    <name>PageSettingsAppPasswordConfirm</name>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppPasswordConfirm.qml" line="57"/>
+        <source>Confirm new password</source>
+        <translation>Введите новый пароль ещё раз</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppPasswordConfirm.qml" line="57"/>
+        <source>Confirm password</source>
+        <translation>Введите пароль ещё раз</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppPasswordConfirm.qml" line="58"/>
+        <source></source>
+        <translation></translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppPasswordConfirm.qml" line="58"/>
+        <source>If the password is forgotten, it cant be recovered. To reset the password, the app settings must be reset.
+Encrypted files can only be opened with the password used to encrypt them</source>
+        <translation>Если забудете пароль, восстановить его нельзя. Чтобы сбросить пароль, придется сбросить все настройки.
+Зашифрованные файлы открываются только тем паролем, которым были зашифрованы</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppPasswordConfirm.qml" line="80"/>
+        <source>Re-enter new password</source>
+        <translation>Введите новый пароль ещё раз</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppPasswordConfirm.qml" line="80"/>
+        <source>Re-enter password</source>
+        <translation>Введите пароль ещё раз</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppPasswordConfirm.qml" line="122"/>
+        <source>Save new password</source>
+        <translation>Сохранить новый пароль</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppPasswordConfirm.qml" line="122"/>
+        <source>Turn on encryption</source>
+        <translation>Включить шифрование</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsAppPasswordConfirm.qml" line="149"/>
+        <source>Passwords not match</source>
+        <translation>Пароли не совпадают</translation>
+    </message>
+</context>
+<context>
     <name>PageSettingsAppSplitTunneling</name>
     <message>
         <location filename="../ui/qml/Pages2/PageSettingsAppSplitTunneling.qml" line="28"/>
@@ -2295,46 +2485,56 @@ Thank you for staying with us!</source>
     </message>
     <message>
         <location filename="../ui/qml/Pages2/PageSettingsApplication.qml" line="198"/>
+        <source>Password &amp; Encryption</source>
+        <translation>Пароль и шифрование</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsApplication.qml" line="199"/>
+        <source>Password protection for backups and configuration files</source>
+        <translation>Защита паролем резервных файлов и файлов конфигурации</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsApplication.qml" line="215"/>
         <source>Logging</source>
         <translation>Логирование</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsApplication.qml" line="199"/>
+        <location filename="../ui/qml/Pages2/PageSettingsApplication.qml" line="216"/>
         <source>Enabled</source>
         <translation>Включено</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsApplication.qml" line="199"/>
+        <location filename="../ui/qml/Pages2/PageSettingsApplication.qml" line="216"/>
         <source>Disabled</source>
         <translation>Отключено</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsApplication.qml" line="214"/>
+        <location filename="../ui/qml/Pages2/PageSettingsApplication.qml" line="231"/>
         <source>Reset settings and remove all data from the application</source>
         <translation>Сбросить настройки и удалить все данные из приложения</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsApplication.qml" line="219"/>
+        <location filename="../ui/qml/Pages2/PageSettingsApplication.qml" line="236"/>
         <source>Reset settings and remove all data from the application?</source>
         <translation>Сбросить настройки и удалить все данные из приложения?</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsApplication.qml" line="220"/>
+        <location filename="../ui/qml/Pages2/PageSettingsApplication.qml" line="237"/>
         <source>All settings will be reset to default. All installed AmneziaVPN services will still remain on the server.</source>
         <translation>Все настройки будут сброшены до значений по умолчанию. Все установленные сервисы AmneziaVPN останутся на сервере.</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsApplication.qml" line="221"/>
+        <location filename="../ui/qml/Pages2/PageSettingsApplication.qml" line="238"/>
         <source>Continue</source>
         <translation>Продолжить</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsApplication.qml" line="222"/>
+        <location filename="../ui/qml/Pages2/PageSettingsApplication.qml" line="239"/>
         <source>Cancel</source>
         <translation>Отменить</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsApplication.qml" line="226"/>
+        <location filename="../ui/qml/Pages2/PageSettingsApplication.qml" line="243"/>
         <source>Cannot reset settings during active connection</source>
         <translation>Невозможно сбросить настройки во время активного соединения</translation>
     </message>
@@ -2357,63 +2557,68 @@ Thank you for staying with us!</source>
         <translation>Вы можете сохранить настройки в файл резервной копии, чтобы восстановить их при следующей установке приложения.</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="90"/>
+        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="81"/>
+        <source>Encryption enabled.</source>
+        <translation>Шифрование включено.</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="100"/>
         <source>The backup will contain your passwords and private keys for all servers added to AmneziaVPN. Keep this information in a secure place.</source>
         <translation>Резервная копия будет содержать ваши пароли и закрытые ключи для всех серверов, добавленных в AmneziaVPN. Храните эту информацию в надежном месте.</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="104"/>
+        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="114"/>
         <source>Make a backup</source>
         <translation>Создать резервную копию</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="111"/>
+        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="121"/>
         <source>Save backup file</source>
         <translation>Сохранить резервную копию</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="112"/>
-        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="145"/>
+        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="122"/>
+        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="155"/>
         <source>Backup files (*.backup)</source>
         <translation>Файлы резервных копий (*.backup)</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="121"/>
+        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="131"/>
         <source>Backup file saved</source>
         <translation>Резервная копия сохранена</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="141"/>
+        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="151"/>
         <source>Restore from backup</source>
         <translation>Восстановить из резервной копии</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="144"/>
+        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="154"/>
         <source>Open backup file</source>
         <translation>Открыть резервную копию</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="155"/>
+        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="179"/>
         <source>Import settings from a backup file?</source>
         <translation>Импортировать настройки из резервной копии?</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="156"/>
+        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="180"/>
         <source>All current settings will be reset</source>
         <translation>Все текущие настройки будут сброшены</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="157"/>
+        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="181"/>
         <source>Continue</source>
         <translation>Продолжить</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="158"/>
+        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="182"/>
         <source>Cancel</source>
         <translation>Отменить</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="162"/>
+        <location filename="../ui/qml/Pages2/PageSettingsBackup.qml" line="186"/>
         <source>Cannot restore backup settings during active connection</source>
         <translation>Невозможно восстановить настройки из резервной копии во время активного соединения</translation>
     </message>
@@ -2696,11 +2901,6 @@ Thank you for staying with us!</source>
         <translation>Логирование</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsLogging.qml" line="51"/>
-        <source>Enabling this function will save application&apos;s logs automatically. By default, logging functionality is disabled. Enable log saving in case of application malfunction.</source>
-        <translation>Включение этой функции позволяет сохранять логи на вашем устройстве. По умолчанию она отключена. Включите сохранение логов в случае сбоев в работе приложения.</translation>
-    </message>
-    <message>
         <location filename="../ui/qml/Pages2/PageSettingsLogging.qml" line="192"/>
         <location filename="../ui/qml/Pages2/PageSettingsLogging.qml" line="218"/>
         <source>Save</source>
@@ -2719,9 +2919,19 @@ Thank you for staying with us!</source>
         <translation>Файл с логами сохранен</translation>
     </message>
     <message>
+        <location filename="../ui/qml/Pages2/PageSettingsLogging.qml" line="51"/>
+        <source>Logs help diagnose app errors and connection issuesLogging is disabled by default. Enable it when troubleshooting or if requested by support</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../ui/qml/Pages2/PageSettingsLogging.qml" line="63"/>
-        <source>Enable logs</source>
-        <translation>Включить запись логов</translation>
+        <source>Enable logging</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageSettingsLogging.qml" line="80"/>
+        <source>Delete all logs</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../ui/qml/Pages2/PageSettingsLogging.qml" line="85"/>
@@ -2744,9 +2954,14 @@ Thank you for staying with us!</source>
         <translation>Логи очищены</translation>
     </message>
     <message>
+        <location filename="../ui/qml/Pages2/PageSettingsLogging.qml" line="157"/>
+        <source>Save logs to file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../ui/qml/Pages2/PageSettingsLogging.qml" line="181"/>
-        <source>Client logs</source>
-        <translation>Логи приложения</translation>
+        <source>App logs</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../ui/qml/Pages2/PageSettingsLogging.qml" line="182"/>
@@ -2759,11 +2974,6 @@ Thank you for staying with us!</source>
         <translation>Открыть папку с логами</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsLogging.qml" line="157"/>
-        <source>Export logs</source>
-        <translation>Сохранить логи</translation>
-    </message>
-    <message>
         <location filename="../ui/qml/Pages2/PageSettingsLogging.qml" line="210"/>
         <source>Service logs</source>
         <translation>Логи службы</translation>
@@ -2773,10 +2983,13 @@ Thank you for staying with us!</source>
         <source>AmneziaVPN-service logs</source>
         <translation>AmneziaVPN-service logs</translation>
     </message>
+</context>
+<context>
+    <name>PageSettingsNewsNotifications</name>
     <message>
-        <location filename="../ui/qml/Pages2/PageSettingsLogging.qml" line="80"/>
-        <source>Clear logs</source>
-        <translation>Очистить логи</translation>
+        <location filename="../ui/qml/Pages2/PageSettingsNewsNotifications.qml" line="33"/>
+        <source>News &amp; Notifications</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -3179,77 +3392,77 @@ Thank you for staying with us!</source>
         <translation>Файл с настройками подключения</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="48"/>
+        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="49"/>
         <source>Connection</source>
         <translation>Соединение</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="75"/>
+        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="76"/>
         <source>Settings</source>
         <translation>Настройки</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="85"/>
+        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="86"/>
         <source>Enable logs</source>
         <translation>Включить запись логов</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="99"/>
+        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="100"/>
         <source>Export client logs</source>
         <translation>Экспорт логов клиента</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="109"/>
+        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="110"/>
         <source>Save</source>
         <translation>Сохранить</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="110"/>
+        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="111"/>
         <source>Logs files (*.log)</source>
         <translation>Файлы логов (*.log)</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="119"/>
+        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="120"/>
         <source>Logs file saved</source>
         <translation>Файл с логами сохранен</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="129"/>
+        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="130"/>
         <source>Support tag</source>
         <translation>Support tag</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="140"/>
+        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="141"/>
         <source>Copied</source>
         <translation>Скопировано</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="159"/>
+        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="160"/>
         <source>Insert the key, add a configuration file or scan the QR-code</source>
         <translation>Вставьте ключ, добавьте файл конфигурации или отсканируйте QR-код</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="169"/>
+        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="170"/>
         <source>Insert key</source>
         <translation>Вставьте ключ</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="170"/>
+        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="171"/>
         <source>Insert</source>
         <translation>Вставить</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="188"/>
+        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="189"/>
         <source>Continue</source>
         <translation>Продолжить</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="205"/>
+        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="206"/>
         <source>Other connection options</source>
         <translation>Другие варианты подключения</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="253"/>
+        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="254"/>
         <source>Site Amnezia</source>
         <translation>Сайт Amnezia</translation>
     </message>
@@ -3279,11 +3492,16 @@ Thank you for staying with us!</source>
         <translation>Настроить VPN на собственном сервере</translation>
     </message>
     <message>
+        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="315"/>
         <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="306"/>
         <source>Restore from backup</source>
         <translation>Восстановить из резервной копии</translation>
     </message>
     <message>
+        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="316"/>
+        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="339"/>
+        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="363"/>
+        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="378"/>
         <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="307"/>
         <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="325"/>
         <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="344"/>
@@ -3293,21 +3511,25 @@ Thank you for staying with us!</source>
         <translation></translation>
     </message>
     <message>
+        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="320"/>
         <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="311"/>
         <source>Open backup file</source>
         <translation>Открыть резервную копию</translation>
     </message>
     <message>
+        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="321"/>
         <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="312"/>
         <source>Backup files (*.backup)</source>
         <translation>Файлы резервных копий (*.backup)</translation>
     </message>
     <message>
+        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="345"/>
         <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="331"/>
         <source>Open config file</source>
         <translation>Открыть файл с конфигурацией</translation>
     </message>
     <message>
+        <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="362"/>
         <location filename="../ui/qml/Pages2/PageSetupWizardConfigSource.qml" line="343"/>
         <source>QR code</source>
         <translation>QR-код</translation>
@@ -3600,8 +3822,13 @@ Thank you for staying with us!</source>
         <translation>Соединение</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageShare.qml" line="323"/>
-        <location filename="../ui/qml/Pages2/PageShare.qml" line="324"/>
+        <location filename="../ui/qml/Pages2/PageShare.qml" line="303"/>
+        <source>Encryption enabled.</source>
+        <translation>Шифрование включено.</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageShare.qml" line="333"/>
+        <location filename="../ui/qml/Pages2/PageShare.qml" line="334"/>
         <source>Server</source>
         <translation>Сервер</translation>
     </message>
@@ -3702,7 +3929,7 @@ Thank you for staying with us!</source>
         <translation>Пользователи</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageShare.qml" line="304"/>
+        <location filename="../ui/qml/Pages2/PageShare.qml" line="314"/>
         <source>User name</source>
         <translation>Имя пользователя</translation>
     </message>
@@ -3859,28 +4086,33 @@ Thank you for staying with us!</source>
         <translation>Если вы поделитесь полным доступом с другими людьми, то они смогут удалять и добавлять протоколы и сервисы на сервер, что приведет к некорректной работе VPN для всех пользователей. </translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageShareFullAccess.qml" line="87"/>
-        <location filename="../ui/qml/Pages2/PageShareFullAccess.qml" line="88"/>
+        <location filename="../ui/qml/Pages2/PageShareFullAccess.qml" line="78"/>
+        <source>Encryption enabled.</source>
+        <translation>Шифрование включено.</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Pages2/PageShareFullAccess.qml" line="97"/>
+        <location filename="../ui/qml/Pages2/PageShareFullAccess.qml" line="98"/>
         <source>Server</source>
         <translation>Сервер</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageShareFullAccess.qml" line="115"/>
+        <location filename="../ui/qml/Pages2/PageShareFullAccess.qml" line="125"/>
         <source>Accessing </source>
         <translation>Доступ </translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageShareFullAccess.qml" line="116"/>
+        <location filename="../ui/qml/Pages2/PageShareFullAccess.qml" line="126"/>
         <source>File with accessing settings to </source>
         <translation>Файл с настройками доступа к </translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageShareFullAccess.qml" line="147"/>
+        <location filename="../ui/qml/Pages2/PageShareFullAccess.qml" line="157"/>
         <source>Share</source>
         <translation>Поделиться</translation>
     </message>
     <message>
-        <location filename="../ui/qml/Pages2/PageShareFullAccess.qml" line="155"/>
+        <location filename="../ui/qml/Pages2/PageShareFullAccess.qml" line="165"/>
         <source>Access error!</source>
         <translation>Ошибка доступа!</translation>
     </message>
@@ -3901,6 +4133,30 @@ Thank you for staying with us!</source>
         <location filename="../ui/qml/Pages2/PageStart.qml" line="210"/>
         <source>Logging is enabled. Note that logs will be automaticallydisabled after 14 days, and all log files will be deleted.</source>
         <translation>Логирование включено. Обратите внимание, что через 14 дней оно будет автоматически отключено, а все файлы логов будут удалены.</translation>
+    </message>
+</context>
+<context>
+    <name>PasswordDrawer</name>
+    <message>
+        <location filename="../ui/qml/Components/PasswordDrawer.qml" line="56"/>
+        <source>Password required</source>
+        <translation>Для продолжения введите пароль</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Components/PasswordDrawer.qml" line="74"/>
+        <source>Password</source>
+        <translation>Пароль</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Components/PasswordDrawer.qml" line="107"/>
+        <source>Done</source>
+        <translation>Готово</translation>
+    </message>
+    <message>
+        <location filename="../ui/qml/Components/PasswordDrawer.qml" line="112"/>
+        <location filename="../ui/qml/Components/PasswordDrawer.qml" line="117"/>
+        <source>Invalid password</source>
+        <translation>Неверный пароль</translation>
     </message>
 </context>
 <context>

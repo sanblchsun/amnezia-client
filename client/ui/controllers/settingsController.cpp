@@ -174,6 +174,8 @@ void SettingsController::backupAppConfig(const QString &fileName)
     config["Conf/useAmneziaDns"] = isAmneziaDnsEnabled();
 
     SystemController::saveFile(fileName, QJsonDocument(config).toJson());
+    if (m_settings->isFileEncryption())
+        SystemController::encryptFile(fileName, m_settings->getPassword(), m_settings->getHint());
 }
 
 void SettingsController::restoreAppConfig(const QString &fileName)
@@ -306,6 +308,57 @@ void SettingsController::toggleStartMinimized(bool enable)
 {
     m_settings->setStartMinimized(enable);
     emit startMinimizedChanged();
+}
+
+bool SettingsController::isFileEncryptionEnabled()
+{
+    return m_settings->isFileEncryption();
+}
+
+void SettingsController::toggleFileEncryption(bool enable)
+{
+    m_settings->setFileEncryption(enable);
+    emit fileEncryptionStateChanged();
+}
+
+void SettingsController::setPassword(QString pwd)
+{
+    m_settings->setPassword(pwd);
+}
+
+QString SettingsController::getPassword()
+{
+    return m_settings->getPassword();
+}
+
+void SettingsController::setHint(QString hint)
+{
+    m_settings->setHint(hint);
+}
+
+QString SettingsController::getHint()
+{
+    return m_settings->getHint();
+}
+
+void SettingsController::setTempPassword(QString pwd)
+{
+    tempPassword = pwd;
+}
+
+QString SettingsController::getTempPassword()
+{
+    return tempPassword;
+}
+
+void SettingsController::setTempHint(QString hint)
+{
+    tempHint = hint;
+}
+
+QString SettingsController::getTempHint()
+{
+    return tempHint;
 }
 
 bool SettingsController::isNewsNotificationsEnabled()

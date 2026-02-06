@@ -32,6 +32,8 @@
         <file>images/controls/history.svg</file>
         <file>images/controls/home.svg</file>
         <file>images/controls/info.svg</file>
+		    <file>images/controls/lock-locked.svg</file>
+		    <file>images/controls/lock-unlocked.svg</file>
         <file>images/controls/mail.svg</file>
         <file>images/controls/map-pin.svg</file>
         <file>images/controls/more-vertical.svg</file>
@@ -132,10 +134,13 @@
         <file>ui/qml/Components/HomeContainersListView.qml</file>
         <file>ui/qml/Components/HomeSplitTunnelingDrawer.qml</file>
         <file>ui/qml/Components/InstalledAppsDrawer.qml</file>
+		    <file>ui/qml/Components/PasswordDrawer.qml</file>
         <file>ui/qml/Components/QuestionDrawer.qml</file>
         <file>ui/qml/Components/SelectLanguageDrawer.qml</file>
         <file>ui/qml/Components/ServersListView.qml</file>
         <file>ui/qml/Components/SettingsContainersListView.qml</file>
+		    <file>ui/qml/Components/EncryptionIndicator.qml</file>
+		
         <file>ui/qml/Components/TransportProtoSelector.qml</file>
         <file>ui/qml/Components/AddSitePanel.qml</file>
         <file>ui/qml/Config/GlobalConfig.qml</file>
@@ -207,6 +212,9 @@
         <file>ui/qml/Pages2/PageSettingsApiServerInfo.qml</file>
         <file>ui/qml/Pages2/PageSettingsApplication.qml</file>
         <file>ui/qml/Pages2/PageSettingsAppSplitTunneling.qml</file>
+		    <file>ui/qml/Pages2/PageSettingsAppEncryption.qml</file>
+		    <file>ui/qml/Pages2/PageSettingsAppPassword.qml</file>
+		    <file>ui/qml/Pages2/PageSettingsAppPasswordConfirm.qml</file>
         <file>ui/qml/Pages2/PageSettingsBackup.qml</file>
         <file>ui/qml/Pages2/PageSettingsConnection.qml</file>
         <file>ui/qml/Pages2/PageSettingsDns.qml</file>
